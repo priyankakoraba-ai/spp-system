@@ -235,6 +235,8 @@ Use synthetic data for every test.
 
 This project is an academic software and machine-learning demonstration.
 
+AI assistance was used during development to support coding, debugging, and documentation.
+
 It is suitable for:
 
 - Student and faculty demonstrations.
