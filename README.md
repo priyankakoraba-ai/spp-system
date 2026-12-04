@@ -252,7 +252,7 @@ Model performance is dataset-dependent, and category labels derive from the scor
 | --- | --- |
 | **Priyanka Koraba** ([@priyankakoraba-ai](https://github.com/priyankakoraba-ai)) | Developer and project lead: application architecture, Flask backend, machine learning, database, UI, documentation, and deployment. |
 | **Manasa Pallapur** | Testing and academic review: academic evaluation parameters and basic functional testing. |
-| **Anushree Gola** | Presentation and coordination: interface feedback and presentation materials. |
+| **Anushree Gola** ([@anushree-gola-04](https://github.com/anushree-gola-04)) | Presentation and coordination: interface feedback and presentation materials. |
 
 ## License
 
